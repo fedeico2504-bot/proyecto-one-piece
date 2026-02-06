@@ -1,0 +1,27 @@
+﻿// Estilos específicos de la página Historia
+.historia {
+  max-width: 900px;
+  margin: 0 auto;
+
+  h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+  }
+}
+
+.historia__content {
+  display: grid;
+  gap: 14px;
+  line-height: 1.7;
+}
+
+.historia__video {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.historia__video iframe {
+  max-width: 100%;
+  border-radius: 10px;
+}

@@ -1,0 +1,59 @@
+﻿// Estilos específicos de la página Capitulos
+.capitulos {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.capitulos h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.sagas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.saga {
+  @extend %card-base;
+  padding: 14px;
+}
+
+.saga h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.saga img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 6px 0 12px;
+  display: block;
+}
+
+.saga ul {
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+@media (max-width: 900px) {
+  .saga img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 640px) {
+  .sagas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .saga img {
+    height: 150px;
+  }
+}

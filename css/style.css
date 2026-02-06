@@ -1,0 +1,375 @@
+@import url("https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Crimson Text", serif;
+  background: #e8dcc3;
+  color: #1c1c1c;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+header {
+  background: linear-gradient(180deg, rgba(5, 35, 53, 0.75), rgba(5, 35, 53, 0.75)), url("../assets/Luffy mapa.jpg") center/cover no-repeat;
+  color: #e6f7ff;
+  padding: 48px 24px 20px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 24px;
+  text-align: left;
+}
+header .header__top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+header .header__home {
+  display: inline-block;
+}
+header .header__home img {
+  width: 140px;
+  height: auto;
+}
+header .header__tagline {
+  justify-self: center;
+  text-align: center;
+  font-size: 22px;
+  opacity: 0.9;
+  max-width: 520px;
+}
+header .header__nav ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 18px;
+  margin-top: 0;
+}
+header .header__nav a {
+  color: #e6f7ff;
+  text-decoration: none;
+  font-weight: 600;
+}
+header .header__nav a:hover {
+  color: #ffd56a;
+}
+
+@media (max-width: 900px) {
+  header {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  header .header__top {
+    align-items: center;
+  }
+  header .header__nav ul {
+    justify-content: center;
+  }
+}
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+  padding: 24px 0 40px;
+}
+
+footer {
+  background: #0b4f6c;
+  padding: 16px 24px;
+}
+footer nav ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+}
+footer nav a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+footer img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.saga, .tripulante, .card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.hero {
+  max-width: 720px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+.hero p {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+.hero .btn {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #ffd56a;
+  color: #1c1c1c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero__image {
+  width: 100%;
+  max-width: 420px;
+  margin: 12px auto 0;
+  display: block;
+  border-radius: 10px;
+}
+
+.carrusel {
+  margin: 10px 0 32px;
+}
+.carrusel .carousel-item img {
+  max-height: 460px;
+  width: 100%;
+  object-fit: contain;
+  background: #0b4f6c;
+}
+
+.destacados h2 {
+  margin-bottom: 16px;
+}
+.destacados__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.card h3 {
+  margin-bottom: 8px;
+}
+.card p {
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.card a {
+  color: #0b4f6c;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 900px) {
+  .hero {
+    max-width: 100%;
+    text-align: left;
+  }
+}
+@media (max-width: 640px) {
+  .hero {
+    text-align: center;
+  }
+}
+.historia {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.historia h1 {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
+
+.historia__content {
+  display: grid;
+  gap: 14px;
+  line-height: 1.7;
+}
+
+.historia__video {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+
+.historia__video iframe {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.contacto {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contacto form {
+  display: grid;
+  gap: 10px;
+}
+
+.contacto input,
+.contacto textarea {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-family: inherit;
+}
+
+.contacto input[type=submit],
+.contacto input[type=reset] {
+  cursor: pointer;
+  width: max-content;
+  padding: 8px 16px;
+}
+
+.faq {
+  margin-top: 24px;
+}
+
+.faq h2 {
+  margin-bottom: 12px;
+}
+
+@media (max-width: 640px) {
+  .contacto form {
+    gap: 8px;
+  }
+  .contacto input,
+  .contacto textarea {
+    width: 100%;
+  }
+  .contacto input[type=submit],
+  .contacto input[type=reset] {
+    width: 100%;
+  }
+}
+.tripulacion {
+  display: grid;
+  gap: 20px;
+}
+
+.tripulacion h1,
+.tripulacion h2 {
+  text-align: center;
+}
+
+.tripulacion h1 {
+  font-size: 30px;
+}
+
+.tripulacion__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.tripulante img {
+  border-radius: 8px;
+  margin-bottom: 8px;
+}
+
+.tripulante h4 {
+  margin-bottom: 6px;
+}
+
+.tripulante p {
+  line-height: 1.5;
+}
+
+.tripulante--centrado {
+  grid-column: 2;
+}
+
+@media (max-width: 900px) {
+  .tripulacion__grid {
+    grid-template-columns: repeat(2, minmax(220px, 1fr));
+  }
+  .tripulante--centrado {
+    grid-column: auto;
+  }
+}
+@media (max-width: 640px) {
+  .tripulacion__grid {
+    grid-template-columns: 1fr;
+  }
+  .tripulante--centrado {
+    grid-column: auto;
+  }
+}
+@media (max-width: 480px) {
+  .tripulante img {
+    border-radius: 6px;
+  }
+}
+.capitulos {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.capitulos h1 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.sagas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+  margin-top: 16px;
+}
+
+.saga {
+  padding: 14px;
+}
+
+.saga h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.saga img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 6px 0 12px;
+  display: block;
+}
+
+.saga ul {
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+}
+
+@media (max-width: 900px) {
+  .saga img {
+    height: 160px;
+  }
+}
+@media (max-width: 640px) {
+  .sagas-grid {
+    grid-template-columns: 1fr;
+  }
+  .saga img {
+    height: 150px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

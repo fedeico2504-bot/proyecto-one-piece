@@ -1,0 +1,17 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: $font-base;
+  background: $color-surface;
+  color: #1c1c1c;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
